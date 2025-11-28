@@ -1,0 +1,198 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+    /* Background */
+    --color-bg-deep: #0a0a1a;
+    --color-bg-surface: #12122a;
+    --color-bg-elevated: #1a1a3a;
+
+    /* Accent */
+    --color-accent-purple: #8b5cf6;
+    --color-accent-cyan: #06b6d4;
+    --color-accent-gold: #f59e0b;
+
+    /* Text */
+    --color-text-bright: #f8fafc;
+    --color-text-dim: #cbd5e1;
+    --color-text-muted: #94a3b8;
+
+    /* Glow */
+    --color-glow-purple: rgba(139, 92, 246, 0.4);
+    --color-glow-cyan: rgba(6, 182, 212, 0.4);
+
+    /* Font */
+    --font-sans: "Pretendard Variable", Pretendard, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+}
+
+/* ========================================
+    Typography System
+   ======================================== */
+
+/* 슬라이드 메인 제목 - 각 슬라이드의 핵심 메시지 */
+.slide-title {
+    font-size: 2rem;
+    line-height: 1.2;
+    font-weight: 700;
+    color: var(--color-text-bright);
+}
+
+@media (min-width: 1024px) {
+    .slide-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* 슬라이드 서브타이틀 - 제목 위 작은 라벨 */
+.slide-subtitle {
+    font-size: 0.875rem;
+    font-family: var(--font-mono);
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
+
+/* 슬라이드 설명 - 제목 아래 부연 설명 */
+.slide-desc {
+    font-size: 0.9375rem;
+    color: var(--color-text-dim);
+    line-height: 1.6;
+}
+
+/* 카드/패널 제목 */
+.card-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--color-text-bright);
+}
+
+/* 카드/패널 내용 텍스트 */
+.card-text {
+    font-size: 0.875rem;
+    color: var(--color-text-dim);
+    line-height: 1.5;
+}
+
+/* 작은 라벨/태그 */
+.label-sm {
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* 아이콘 박스 - 큰 사이즈 (슬라이드 상단 대표 아이콘) */
+.icon-box-lg {
+    width: 3.5rem;
+    height: 3.5rem;
+}
+
+.icon-box-lg svg {
+    width: 1.75rem;
+    height: 1.75rem;
+}
+
+/* 아이콘 박스 - 중간 사이즈 (카드 내 아이콘) */
+.icon-box-md {
+    width: 2.75rem;
+    height: 2.75rem;
+}
+
+.icon-box-md svg {
+    width: 1.375rem;
+    height: 1.375rem;
+}
+
+/* 아이콘 박스 - 작은 사이즈 (리스트 아이콘) */
+.icon-box-sm {
+    width: 2.25rem;
+    height: 2.25rem;
+}
+
+.icon-box-sm svg {
+    width: 1.125rem;
+    height: 1.125rem;
+}
+
+/* 버튼 기본 스타일 */
+.btn-primary {
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 0.75rem;
+}
+
+.btn-secondary {
+    padding: 0.5rem 1rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+}
+
+/* 섹션 간격 */
+.slide-content {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 2rem;
+    width: 100%;
+}
+
+/* 헤더 영역 마진 */
+.slide-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* 코드 텍스트 */
+.code-text {
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+}
+
+/* 힌트/안내 텍스트 */
+.hint-text {
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background-color: var(--color-bg-deep);
+    color: var(--color-text-bright);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+
+::selection {
+    background-color: var(--color-accent-purple);
+    color: white;
+}
+
+/* Glow utilities */
+.glow-purple {
+    box-shadow: 0 0 20px var(--color-glow-purple),
+        0 0 40px var(--color-glow-purple);
+}
+
+.glow-cyan {
+    box-shadow: 0 0 20px var(--color-glow-cyan), 0 0 40px var(--color-glow-cyan);
+}
+
+.text-glow-purple {
+    text-shadow: 0 0 20px var(--color-glow-purple),
+        0 0 40px var(--color-glow-purple);
+}
+
+.text-glow-cyan {
+    text-shadow: 0 0 20px var(--color-glow-cyan),
+        0 0 40px var(--color-glow-cyan);
+}
